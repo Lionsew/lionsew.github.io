@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <!--
-  Kinetic Template (Adaptado para Javier Chacón)
+  Kinetic Template (Optimizado para Móviles - Javier Chacón)
 -->
 <html lang="es">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
         <title>Javier Chacón // Data Analyst & ML Specialist</title>
         <meta name="description"
               content="Portfolio de Javier Chacón Pérez, Graduado en Matemáticas por la Universidad de Alicante, especializado en Pricing Analysis, Series Temporales, Machine Learning, Python y SQL.">
@@ -25,21 +25,77 @@
         <link rel="stylesheet" href="templatemo-631-kinetic-style.css">
         <style>
             :root {
-                --accent-1: #ff7700 !important; /* Forzamos el naranja uniforme en todo el sitio */
+                --accent-1: #ff7700 !important;
             }
             .reveal {
-                padding-top: 80px;
-                margin-top: 40px;
+                padding-top: 50px;
+                margin-top: 20px;
             }
             .reveal-cap {
-                margin-bottom: 40px;
+                margin-bottom: 25px;
             }
             .reveal-cap h2 {
-                margin-top: 20px;
+                margin-top: 15px;
                 line-height: 1.15;
             }
-            /* Unificación global para asegurar que los elementos destacados usen el naranja correcto */
             a { color: var(--accent-1); }
+
+            /* Optimizaciones específicas para dispositivos móviles */
+            @media (max-width: 768px) {
+                body {
+                    overflow-x: hidden;
+                }
+                .topbar {
+                    padding: 10px 15px;
+                    flex-direction: column;
+                    gap: 10px;
+                    align-items: flex-start;
+                }
+                .nav-index {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 8px 12px;
+                    font-size: 0.75rem;
+                }
+                .hero {
+                    padding: 40px 15px;
+                    min-height: auto;
+                }
+                .hero-foot {
+                    margin-top: 20px;
+                }
+                .matrix-wrap {
+                    padding: 15px;
+                }
+                /* Bloque de presentación adaptado a móvil */
+                #about > div:nth-child(2) {
+                    flex-direction: column;
+                    padding: 20px !important;
+                }
+                #about > div:nth-child(2) > div:last-child {
+                    width: 100%;
+                    justify-content: stretch;
+                }
+                #about > div:nth-child(2) > div:last-child a {
+                    flex: 1;
+                    text-align: center;
+                }
+                .matrix {
+                    grid-template-columns: 1fr !important;
+                }
+                .cell {
+                    min-height: 140px;
+                }
+                .initiate-inner {
+                    padding: 40px 15px;
+                }
+                .sig-foot {
+                    flex-direction: column;
+                    gap: 10px;
+                    text-align: center;
+                    padding: 20px 15px;
+                }
+            }
         </style>
     </head>
     <body>
@@ -49,7 +105,7 @@
             <div class="nav-index">
                 <a href="#hero">01 / Inicio</a>
                 <a href="#about">02 / Perfil</a>
-                <a href="#skills">03 / Stack & Experiencia</a>
+                <a href="#skills">03 / Stack & Exp</a>
                 <a href="#projects">04 / Proyectos</a>
                 <a href="#initiate">05 / Contacto</a>
             </div>
@@ -57,7 +113,7 @@
 
         <!-- ====================== 01 HERO ====================== -->
         <section class="hero" id="hero">
-            <h1 class="hero-title" style="font-size: clamp(2.5rem, 11vw, 9rem);">DATA<br><b style="color: var(--accent-1);">SCIENTIST</b></h1>
+            <h1 class="hero-title" style="font-size: clamp(2.2rem, 10vw, 9rem);">DATA<br><b style="color: var(--accent-1);">SCIENTIST</b></h1>
             <svg class="string-svg"
                  id="stringSvg"
                  preserveAspectRatio="none"
@@ -71,7 +127,7 @@
                 <span class="mono-label" style="color:var(--accent-1);">Graduado en Matemáticas // Pricing & ML Analyst</span>
                 <p>De pequeño ya decía que quería dedicarme a resolver problemas. Hoy combino el rigor matemático con el Machine Learning y el análisis estratégico para optimizar la toma de decisiones.</p>
             </div>
-            <div class="hero-hint">[ mueve el cursor para interactuar ]</div>
+            <div class="hero-hint">[ toca o desliza para interactuar ]</div>
         </section>
 
         <!-- ====================== 02 ABOUT & SKILLS MATRIX ====================== -->
@@ -85,13 +141,13 @@
             <div style="margin-bottom: 40px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; background: var(--surf-1); border: 1px solid var(--edge-1); padding: 30px;">
                 <div style="max-width: 600px;">
                     <span class="mono-label" style="display: block; margin-bottom: 8px; color: var(--accent-1);">Pricing Analyst @ Centauro Rent a Car</span>
-                    <h3 style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 12px; color: var(--text-main);">Hola, soy Javier Chacón Pérez</h3>
+                    <h3 style="font-family: 'Syne', sans-serif; font-size: 1.3rem; margin-bottom: 12px; color: var(--text-main);">Hola, soy Javier Chacón Pérez</h3>
                     <p style="font-size: 0.85rem; line-height: 1.6; opacity: 0.8;">Especializado en optimización de tarifas dinámicas, análisis de demanda, desarrollo de cuadros de mando (Power BI, Tableau) y forecasting con algoritmos de Machine Learning y Series Temporales.</p>
                 </div>
-                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                    <a href="./assets/Javi_Resume_ESP.pdf" download target="_blank" style="padding: 10px 18px; background: var(--accent-1); color: #000; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">Descargar CV</a>
-                    <a href="https://github.com/Lionsew" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">GitHub</a>
-                    <a href="https://www.linkedin.com/in/javier-chacon-perez/" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">LinkedIn</a>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap; width: 100%;">
+                    <a href="./assets/Javi_Resume_ESP.pdf" download target="_blank" style="padding: 10px 18px; background: var(--accent-1); color: #000; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none; text-align: center;">Descargar CV</a>
+                    <a href="https://github.com/Lionsew" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none; text-align: center;">GitHub</a>
+                    <a href="https://www.linkedin.com/in/javier-chacon-perez/" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none; text-align: center;">LinkedIn</a>
                 </div>
             </div>
         </section>
@@ -100,7 +156,7 @@
         <section class="matrix-wrap" id="skills" style="padding-top: 0; margin-bottom: 60px;">
             <div class="section-head">
                 <h2>EXPERIENCIA Y <i>STACK</i></h2>
-                <p>Haz clic en cualquier celda para conocer mi trayectoria y capacidades.</p>
+                <p>Pulsa en cualquier celda para desplegar información detallada.</p>
             </div>
             <div class="matrix" id="matrix">
                 <!-- Cell 01 -->
@@ -182,7 +238,7 @@
         <section class="reveal" id="projects">
             <div class="reveal-cap">
                 <span class="mono-label" style="color:var(--accent-1);">Proyecto Principal // End-to-End</span>
-                <h2 style="margin-top: 15px; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.15;">AIR QUALITY <i style="color:var(--accent-1);">ML API</i></h2>
+                <h2 style="margin-top: 15px; font-size: clamp(1.8rem, 5vw, 4.5rem); line-height: 1.15;">AIR QUALITY <i style="color:var(--accent-1);">ML API</i></h2>
                 <p style="font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-1); margin-top:20px;">
                     [ <a href="https://lionsew-air-quality-ml-api.hf.space" target="_blank" style="color:var(--accent-1); text-decoration:underline;">Ver Demo en vivo</a> / <a href="https://github.com/Lionsew/air-quality-ml-api" target="_blank" style="color:var(--accent-1); text-decoration:underline;">Código en GitHub</a> ]
                 </p>
@@ -232,6 +288,9 @@
                     setTimeout(() => { note.textContent = 'chaconperezjavier@gmail.com'; }, 2500);
                 });
             }
+
+            // Soporte táctil adicional para elementos interactivos en móviles
+            document.addEventListener('touchstart', function() {}, {true: true});
         </script>
     </body>
 </html>
