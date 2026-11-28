@@ -1,29 +1,46 @@
 <!DOCTYPE html>
 <!--
-  Kinetic Template (Adapted for Javier Chacón)
-  https://templatemo.com/tm-631-kinetic
+  Kinetic Template (Adaptado para Javier Chacón)
 -->
 <html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Javier Chacón // Junior Data Scientist</title>
+        <title>Javier Chacón // Data Analyst & ML Specialist</title>
         <meta name="description"
-              content="Portfolio de Javier Chacón, Junior Data Scientist especializado en Machine Learning, Python, SQL y despliegue de modelos con FastAPI y Docker.">
+              content="Portfolio de Javier Chacón Pérez, Graduado en Matemáticas por la Universidad de Alicante, especializado en Pricing Analysis, Series Temporales, Machine Learning, Python y SQL.">
         
         <!-- Open Graph / Redes Sociales -->
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://lionsew.github.io/">
-        <meta property="og:title" content="Javier Chacón | Junior Data Scientist & ML">
-        <meta property="og:description" content="Explora mis proyectos de Machine Learning y despliegue de modelos en producción.">
+        <meta property="og:title" content="Javier Chacón Pérez | Data Analyst & ML Specialist">
+        <meta property="og:description" content="Explora mis proyectos de análisis de datos, pricing estratégico y modelos de series temporales.">
         
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap"
               rel="stylesheet">
-        <!-- Lucide Icons para mantener tus iconos limpios -->
+        <!-- Lucide Icons -->
         <script src="https://unpkg.com/lucide@latest"></script>
         <link rel="stylesheet" href="templatemo-631-kinetic-style.css">
+        <style>
+            :root {
+                --accent-1: #ff7700 !important; /* Forzamos el naranja uniforme en todo el sitio */
+            }
+            .reveal {
+                padding-top: 80px;
+                margin-top: 40px;
+            }
+            .reveal-cap {
+                margin-bottom: 40px;
+            }
+            .reveal-cap h2 {
+                margin-top: 20px;
+                line-height: 1.15;
+            }
+            /* Unificación global para asegurar que los elementos destacados usen el naranja correcto */
+            a { color: var(--accent-1); }
+        </style>
     </head>
     <body>
         <!-- ====================== TOP BAR ====================== -->
@@ -32,15 +49,15 @@
             <div class="nav-index">
                 <a href="#hero">01 / Inicio</a>
                 <a href="#about">02 / Perfil</a>
-                <a href="#skills">03 / Stack</a>
-                <a href="#projects">04 / Proyecto</a>
+                <a href="#skills">03 / Stack & Experiencia</a>
+                <a href="#projects">04 / Proyectos</a>
                 <a href="#initiate">05 / Contacto</a>
             </div>
         </nav>
 
         <!-- ====================== 01 HERO ====================== -->
         <section class="hero" id="hero">
-            <h1 class="hero-title" style="font-size: clamp(2.5rem, 11vw, 9rem);">DATA<br><b>SCI</b>ENCE</h1>
+            <h1 class="hero-title" style="font-size: clamp(2.5rem, 11vw, 9rem);">DATA<br><b style="color: var(--accent-1);">SCIENTIST</b></h1>
             <svg class="string-svg"
                  id="stringSvg"
                  preserveAspectRatio="none"
@@ -51,8 +68,8 @@
                 <circle class="string-grip"   id="grip"    r="7"></circle>
             </svg>
             <div class="hero-foot">
-                <span class="mono-label">Junior Data Scientist & ML</span>
-                <p>De pequeño ya decía que quería dedicarme a resolver problemas. Hoy, el Machine Learning me permite hallar respuestas donde parecía imposible.</p>
+                <span class="mono-label" style="color:var(--accent-1);">Graduado en Matemáticas // Pricing & ML Analyst</span>
+                <p>De pequeño ya decía que quería dedicarme a resolver problemas. Hoy combino el rigor matemático con el Machine Learning y el análisis estratégico para optimizar la toma de decisiones.</p>
             </div>
             <div class="hero-hint">[ mueve el cursor para interactuar ]</div>
         </section>
@@ -60,100 +77,103 @@
         <!-- ====================== 02 ABOUT & SKILLS MATRIX ====================== -->
         <section class="matrix-wrap" id="about">
             <div class="section-head">
-                <h2>SOBRE <i>MÍ</i> Y <i>STACK</i></h2>
-                <p>Herramientas y tecnologías aplicadas en mis pipelines de datos y modelos en producción.</p>
+                <h2>SOBRE <i>MÍ</i> Y <i>PERFIL</i></h2>
+                <p>Matemático por la Universidad de Alicante enfocado en la analítica avanzada, pricing dinámico y modelado de datos.</p>
             </div>
             
             <!-- Bloque de presentación y enlaces rápidos -->
             <div style="margin-bottom: 40px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; background: var(--surf-1); border: 1px solid var(--edge-1); padding: 30px;">
                 <div style="max-width: 600px;">
-                    <span class="mono-label" style="display: block; margin-bottom: 8px;">Disponible para oportunidades</span>
-                    <h3 style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 12px; color: var(--text-main);">Hola, soy Javier Chacón</h3>
-                    <p style="font-size: 0.8rem; line-height: 1.6; opacity: 0.8;">Especializado en Machine Learning, Python, SQL y despliegue de modelos en producción con FastAPI y Docker.</p>
+                    <span class="mono-label" style="display: block; margin-bottom: 8px; color: var(--accent-1);">Pricing Analyst @ Centauro Rent a Car</span>
+                    <h3 style="font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: 12px; color: var(--text-main);">Hola, soy Javier Chacón Pérez</h3>
+                    <p style="font-size: 0.85rem; line-height: 1.6; opacity: 0.8;">Especializado en optimización de tarifas dinámicas, análisis de demanda, desarrollo de cuadros de mando (Power BI, Tableau) y forecasting con algoritmos de Machine Learning y Series Temporales.</p>
                 </div>
                 <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                    <a href="./assets/Javi_Resume_ESP.pdf" download target="_blank" style="padding: 10px 18px; background: var(--accent-1); color: var(--bg-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase;">Descargar CV</a>
-                    <a href="https://github.com/Lionsew" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--text-main); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase;">GitHub</a>
-                    <a href="https://linkedin.com/in/javier-chacon-perez" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--text-main); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase;">LinkedIn</a>
+                    <a href="./assets/Javi_Resume_ESP.pdf" download target="_blank" style="padding: 10px 18px; background: var(--accent-1); color: #000; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">Descargar CV</a>
+                    <a href="https://github.com/Lionsew" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">GitHub</a>
+                    <a href="https://www.linkedin.com/in/javier-chacon-perez/" target="_blank" style="padding: 10px 18px; background: transparent; border: 1px solid var(--accent-1); color: var(--text-main); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;">LinkedIn</a>
                 </div>
             </div>
         </section>
 
-        <!-- ====================== 03 MATRIX ACCORDION (Habilidades / Proyectos) ====================== -->
-        <section class="matrix-wrap" id="skills" style="padding-top: 0;">
+        <!-- ====================== 03 MATRIX ACCORDION (Experiencia / Stack) ====================== -->
+        <section class="matrix-wrap" id="skills" style="padding-top: 0; margin-bottom: 60px;">
             <div class="section-head">
-                <h2>ÁREAS DE <i>EXPERTISE</i></h2>
-                <p>Selecciona cualquier celda para expandir detalles técnicos.</p>
+                <h2>EXPERIENCIA Y <i>STACK</i></h2>
+                <p>Haz clic en cualquier celda para conocer mi trayectoria y capacidades.</p>
             </div>
             <div class="matrix" id="matrix">
                 <!-- Cell 01 -->
-                <div class="cell" tabindex="0" role="button" aria-label="Machine Learning">
+                <div class="cell" tabindex="0" role="button" aria-label="Centauro Rent a Car">
                     <div class="cell-media" style="background: linear-gradient(rgba(8,8,10,0.4), rgba(8,8,10,0.8)), var(--surf-2);"></div>
-                    <div class="cell-num">01</div>
-                    <div class="cell-name">Machine Learning</div>
-                    <div class="cell-detail">Modelado supervisado, métricas de evaluación avanzadas, ajuste de hiperparámetros y feature engineering con Scikit-Learn, XGBoost y LightGBM.</div>
-                    <div class="cell-cat">Scikit-Learn / XGBoost</div>
+                    <div class="cell-num" style="color:var(--accent-1);">01</div>
+                    <div class="cell-name">Centauro Rent a Car</div>
+                    <div class="cell-detail">Pricing Analyst (Jun 2026 - Presente): Estrategia de precios, análisis de elasticidad de demanda para maximizar el RevPAR, scraping de mercado y automatización de reportes (reduciendo un 30% el tiempo operativo).</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Pricing & Revenue</div>
                 </div>
                 <!-- Cell 02 -->
-                <div class="cell" tabindex="0" role="button" aria-label="Python y SQL">
+                <div class="cell" tabindex="0" role="button" aria-label="Fed. Española de Jugger">
                     <div class="cell-media" style="background: linear-gradient(rgba(8,8,10,0.4), rgba(8,8,10,0.8)), var(--surf-2);"></div>
-                    <div class="cell-num">02</div>
-                    <div class="cell-name">Python & SQL</div>
-                    <div class="cell-detail">Ingesta robusta de datos, limpieza avanzada, manipulación eficiente con Pandas y NumPy, y consultas complejas en bases de datos relacionales (PostgreSQL).</div>
-                    <div class="cell-cat">Pandas / PostgreSQL</div>
+                    <div class="cell-num" style="color:var(--accent-1);">02</div>
+                    <div class="cell-name">Fed. Española de Jugger</div>
+                    <div class="cell-detail">Analista de Datos / Asistente Estadístico (Ene 2025 - Sep 2025): Recolección, limpieza y análisis estadístico de rendimiento deportivo con Python y Excel para optimizar la asignación de recursos.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Estadística & Sports Analytics</div>
                 </div>
                 <!-- Cell 03 -->
-                <div class="cell" tabindex="0" role="button" aria-label="Data Viz & EDA">
+                <div class="cell" tabindex="0" role="button" aria-label="Python y SQL">
                     <div class="cell-media" style="background: linear-gradient(rgba(8,8,10,0.4), rgba(8,8,10,0.8)), var(--surf-2);"></div>
-                    <div class="cell-num">03</div>
-                    <div class="cell-name">Data Viz & EDA</div>
-                    <div class="cell-detail">Storytelling visual enfocado tanto a perfiles técnicos como de negocio mediante gráficos interactivos y dashboards analíticos claros.</div>
-                    <div class="cell-cat">Plotly / Streamlit</div>
+                    <div class="cell-num" style="color:var(--accent-1);">03</div>
+                    <div class="cell-name">Python & SQL</div>
+                    <div class="cell-detail">Procesamiento y limpieza con Pandas y NumPy, manipulación de bases de datos relacionales SQL, modelos de regresión, clasificación, clustering y modelado predictivo.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Python / SQL / ML</div>
                 </div>
                 <!-- Cell 04 -->
-                <div class="cell" tabindex="0" role="button" aria-label="MLOps y Despliegue">
+                <div class="cell" tabindex="0" role="button" aria-label="Power BI y Visualización">
                     <div class="cell-media" style="background: linear-gradient(rgba(8,8,10,0.4), rgba(8,8,10,0.8)), var(--surf-2);"></div>
-                    <div class="cell-num">04</div>
-                    <div class="cell-name">MLOps & Herramientas</div>
-                    <div class="cell-detail">Buenas prácticas de desarrollo, control de versiones, contenerización con Docker y empaquetado de servicios con FastAPI.</div>
-                    <div class="cell-cat">Docker / FastAPI</div>
+                    <div class="cell-num" style="color:var(--accent-1);">04</div>
+                    <div class="cell-name">BI & Visualización</div>
+                    <div class="cell-detail">Diseño de dashboards interactivos y cuadros de mando orientados a negocio mediante Power BI, Tableau, Matplotlib y Seaborn.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Power BI / Tableau</div>
                 </div>
                 <!-- Cell 05 -->
                 <div class="cell" tabindex="0" role="button" aria-label="Air Quality ML API">
                     <div class="cell-media" style="background-image:url('./assets/air-quality-preview.png')"></div>
-                    <div class="cell-num">05</div>
+                    <div class="cell-num" style="color:var(--accent-1);">05</div>
                     <div class="cell-name">Air Quality ML API</div>
-                    <div class="cell-detail">Pipeline End-to-End para predicción y monitoreo de calidad del aire en tiempo real, expuesto mediante API REST y documentación interactiva.</div>
-                    <div class="cell-cat">Proyecto Destacado</div>
+                    <div class="cell-detail">Pipeline End-to-End para predicción y monitoreo de calidad del aire en tiempo real con FastAPI, Scikit-Learn y Docker.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Proyecto Destacado</div>
                 </div>
-                <!-- Cells 06 a 09 (Relleno estético interactivo del template original) -->
-                <div class="cell" tabindex="0" role="button" aria-label="Pipeline Modular">
+                <!-- Cell 06 -->
+                <div class="cell" tabindex="0" role="button" aria-label="Herramientas y Entornos">
                     <div class="cell-media" style="background: var(--surf-1);"></div>
-                    <div class="cell-num">06</div>
-                    <div class="cell-name">Arquitectura Modular</div>
-                    <div class="cell-detail">Diseño de código limpio, mantenible y preparado para integración continua y pruebas unitarias automatizadas.</div>
-                    <div class="cell-cat">Clean Code</div>
+                    <div class="cell-num" style="color:var(--accent-1);">06</div>
+                    <div class="cell-name">Herramientas & Git</div>
+                    <div class="cell-detail">Manejo fluido de Jupyter Notebooks, control de versiones con Git, automatización de procesos y optimización avanzada con macros en Excel.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Git / Jupyter / Excel</div>
                 </div>
-                <div class="cell" tabindex="0" role="button" aria-label="Git Workflow">
+                <!-- Cell 07 -->
+                <div class="cell" tabindex="0" role="button" aria-label="Grado Matemáticas">
                     <div class="cell-media" style="background: var(--surf-1);"></div>
-                    <div class="cell-num">07</div>
-                    <div class="cell-name">Git & GitHub</div>
-                    <div class="cell-detail">Control de versiones profesional, ramas de trabajo estructuradas y despliegues automatizados hacia entornos Cloud y Hugging Face Spaces.</div>
-                    <div class="cell-cat">Control de Versiones</div>
+                    <div class="cell-num" style="color:var(--accent-1);">07</div>
+                    <div class="cell-name">Grado en Matemáticas</div>
+                    <div class="cell-detail">Universidad de Alicante (Sep 2019 - Jun 2026). Trabajo de Fin de Grado enfocado en métodos de aprendizaje automático para Series Temporales (N-BEATS, Transformers, TimeGPT).</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Universidad de Alicante</div>
                 </div>
-                <div class="cell" tabindex="0" role="button" aria-label="Optimización">
+                <!-- Cell 08 -->
+                <div class="cell" tabindex="0" role="button" aria-label="Docencia">
                     <div class="cell-media" style="background: var(--surf-1);"></div>
-                    <div class="cell-num">08</div>
-                    <div class="cell-name">Optimización</div>
-                    <div class="cell-detail">Reducción de latencia en inferencia de modelos y optimización del uso de memoria en estructuras de datos pesadas.</div>
-                    <div class="cell-cat">Rendimiento</div>
+                    <div class="cell-num" style="color:var(--accent-1);">08</div>
+                    <div class="cell-name">Docencia y Comunicación</div>
+                    <div class="cell-detail">Profesor en Centro de Estudios Tómbola (Sep 2023 - Jun 2024), mejorando el rendimiento de los estudiantes hasta en un 20% y reforzando habilidades de comunicación analítica.</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Soft Skills</div>
                 </div>
-                <div class="cell" tabindex="0" role="button" aria-label="Aprendizaje Continuo">
+                <!-- Cell 09 -->
+                <div class="cell" tabindex="0" role="button" aria-label="Idiomas">
                     <div class="cell-media" style="background: var(--surf-1);"></div>
-                    <div class="cell-num">09</div>
-                    <div class="cell-name">Evolución Constante</div>
-                    <div class="cell-detail">Siempre explorando nuevas técnicas de Deep Learning, procesamiento de lenguaje natural y arquitectura de datos moderna.</div>
-                    <div class="cell-cat">Research</div>
+                    <div class="cell-num" style="color:var(--accent-1);">09</div>
+                    <div class="cell-name">Idiomas</div>
+                    <div class="cell-detail">Español (Nativo), Inglés (Competencia profesional completa) y Francés (DELF A2).</div>
+                    <div class="cell-cat" style="color:var(--accent-1);">Idiomas</div>
                 </div>
             </div>
         </section>
@@ -161,14 +181,13 @@
         <!-- ====================== 04 LENTICULAR (Destacando el Proyecto Principal) ====================== -->
         <section class="reveal" id="projects">
             <div class="reveal-cap">
-                <span class="mono-label">Proyecto Principal // End-to-End</span>
-                <h2>AIR QUALITY <i>ML API</i></h2>
-                <p style="font-size:.64rem; letter-spacing:.22em; text-transform:uppercase; color:var(--accent-1); margin-top:10px">
+                <span class="mono-label" style="color:var(--accent-1);">Proyecto Principal // End-to-End</span>
+                <h2 style="margin-top: 15px; font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.15;">AIR QUALITY <i style="color:var(--accent-1);">ML API</i></h2>
+                <p style="font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-1); margin-top:20px;">
                     [ <a href="https://lionsew-air-quality-ml-api.hf.space" target="_blank" style="color:var(--accent-1); text-decoration:underline;">Ver Demo en vivo</a> / <a href="https://github.com/Lionsew/air-quality-ml-api" target="_blank" style="color:var(--accent-1); text-decoration:underline;">Código en GitHub</a> ]
                 </p>
             </div>
-            <div class="lenti-stage" id="lentiStage">
-                <!-- Puedes cambiar data-front y data-back con las imágenes de tu proyecto -->
+            <div class="lenti-stage" id="lentiStage" style="margin-top: 30px;">
                 <div class="lenti" id="lenti" aria-hidden="true"
                      data-front="./assets/air-quality-preview.png"
                      data-back="./assets/air-quality-preview-2.png"></div>
@@ -181,13 +200,13 @@
                 <h2 class="scatter" id="scatter">JAVIER.CHACON // CONTACTO</h2>
                 <div class="sub-wrap" id="subWrap">
                     <div style="margin-bottom: 20px; font-size: 0.9rem; font-weight: 700; color: var(--bg-main);">
-                        ¿Tienes un proyecto o vacante en mente? Escríbeme directamente:
+                        ¿Quieres analizar nuevos proyectos o vacantes? Hablemos:
                     </div>
                     <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-                        <a href="mailto:chaconperezjavier@gmail.com" class="sub-btn" style="text-decoration: none; display: inline-block;">
+                        <a href="mailto:chaconperezjavier@gmail.com" class="sub-btn" style="text-decoration: none; display: inline-block; background: var(--accent-1); color: #000;">
                             Enviar Correo
                         </a>
-                        <button type="button" class="sub-btn" id="copy-email-btn">
+                        <button type="button" class="sub-btn" id="copy-email-btn" style="border-color: var(--accent-1);">
                             Copiar Email
                         </button>
                     </div>
@@ -195,16 +214,14 @@
                 </div>
             </div>
             <div class="sig-foot">
-                <span>© 2026 Javier Chacón // Junior Data Scientist</span>
+                <span>© 2026 Javier Chacón Pérez // Data & Pricing Analyst</span>
                 <span>Desplegado en GitHub Pages</span>
                 <span>Template by <a href="https://templatemo.com" rel="nofollow" target="_blank">TemplateMo</a></span>
             </div>
         </footer>
 
-        <!-- Script original del template que controla las físicas de la cuerda, acordeón y efectos -->
         <script src="templatemo-631-kinetic-script.js"></script>
         <script>
-            // Inicializar iconos si se usan de Lucide y botón de copiar email
             lucide.createIcons();
             const copyBtn = document.getElementById('copy-email-btn');
             if(copyBtn) {
