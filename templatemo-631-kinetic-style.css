@@ -689,3 +689,111 @@ a {
         transform: none !important;
     }
 }
+
+/* =========================================================
+   REPARACIÓN ESPECÍFICA PARA DISPOSITIVOS MÓVILES (≤768px)
+   ========================================================= */
+@media (max-width: 768px) {
+    /* --- HERO REPAIR --- */
+    .hero {
+        height: auto;
+        min-height: 90vh;
+        padding: 100px 20px 60px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 4;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-title {
+        /* Ajustar tamaño fluido para que no tape el texto contiguo */
+        font-size: clamp(2.5rem, 12vw, 4.5rem) !important;
+        line-height: 1.05;
+        margin-bottom: 24px;
+        text-shadow: none;
+    }
+
+    .hero-foot {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    .hero-foot p {
+        max-width: 100%;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .hero-hint {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin-top: 25px;
+        font-size: 0.6rem;
+    }
+
+    /* --- PROYECTO LENTICULAR REPAIR --- */
+    .reveal {
+        height: auto;
+        min-height: auto;
+        padding: 60px 15px;
+    }
+
+    .lenti-stage {
+        padding: 0;
+        width: 100%;
+    }
+
+    .lenti {
+        width: 90vw;
+        height: 35vh;
+        max-height: 300px;
+    }
+
+    .face {
+        background-size: 90vw 35vh !important;
+    }
+
+    /* --- FOOTER & CONTACTO REPAIR --- */
+    .initiate {
+        min-height: auto;
+        padding: 80px 20px 100px 20px;
+    }
+
+    .scatter {
+        font-size: clamp(1.8rem, 8vw, 3rem) !important;
+        line-height: 1.2;
+    }
+
+    .sub-wrap {
+        width: 100%;
+    }
+
+    .sig-foot {
+        position: relative;
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 30px 15px 15px 15px;
+        margin-top: 40px;
+        border-top: 1px solid rgba(8, 8, 10, 0.15);
+    }
+}
